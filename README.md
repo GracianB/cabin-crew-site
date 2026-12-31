@@ -1,9 +1,11 @@
-﻿# Gracian Baena | Cabin Crew Portfolio
+# Gracián Baena | Cabin Crew Portfolio
 
-[← Volver al hub GracianB](https://gracianb.github.io/GracianB/)
+[**Open the portfolio ↗**](https://gracianb.github.io/cabin-crew-site/) · [← Volver al hub GracianB](https://gracianb.github.io/GracianB/)
 
-A public, independent aviation candidate website.
+A public, independent aviation candidate website, in English and Spanish.
 Prior ESATUR training, an international service career, and a deliberate return to aviation.
+
+> **En español:** portfolio público e independiente de candidato de aviación, en inglés y español. Formación ESATUR previa, carrera internacional de servicio y regreso deliberado a la aviación.
 
 Not affiliated with or endorsed by any airline.
 No current Cabin Crew qualification or commercial flight history is claimed.
@@ -15,7 +17,8 @@ No password, analytics or visitor accounts.
 Published using GitHub Pages.
 
 
-## Public browser quality gate
+<details>
+<summary><strong>Public browser quality gate</strong> (developer details)</summary>
 
 A reproducible Chromium check verifies the actual static site at 320, 390, 768 and 1440 px, including menu navigation, Escape, six-step timeline, keyboard focus, recruiter introduction, reduced motion, local network errors, horizontal overflow, and absence of linked private CV/application files.
 
@@ -28,6 +31,7 @@ npm install --no-save --no-package-lock playwright@1.58.2
 npx playwright install chromium
 node scripts/browser-smoke.mjs
 ```
+</details>
 
 ## Appearance and portfolio navigation
 
