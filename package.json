@@ -1,0 +1,12 @@
+{
+  "name": "cabin-crew-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public, independent Cabin Crew candidate portfolio (ES/EN).",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "check": "node --check script.js && node --check language.js && node --check preferences.js && node --check v4-flight.js && node --check v6.js && node --check v7.js && node --check scripts/browser-smoke.mjs",
+    "test:browser": "node scripts/browser-smoke.mjs"
+  }
+}
